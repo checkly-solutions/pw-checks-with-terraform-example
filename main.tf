@@ -80,7 +80,7 @@ resource "checkly_playwright_check_suite" "example-pw-check-with-tf" {
     }
 
     playwright {
-      version = "1.57.0"
+      version = "1.58.02"
 
       device {
         type = "chromium"
